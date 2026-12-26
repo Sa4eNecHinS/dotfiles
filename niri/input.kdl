@@ -1,0 +1,15 @@
+input {
+    keyboard {
+        xkb {
+            layout "us,ru"
+            options "grp:alt_shift_toggle"
+        }
+    }
+
+    touchpad {
+        tap
+        tap-button-map "left-right-middle"
+    }
+
+    warp-mouse-to-focus mode="center-xy-always"
+}
