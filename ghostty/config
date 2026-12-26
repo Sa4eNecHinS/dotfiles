@@ -42,7 +42,8 @@ palette = 14=#a4ffff
 palette = 15=#ffffff
 
 
-font-size = 13
+font-size = 15.6
+window-inherit-font-size = false
 # курсор сплошным толстым блоком 
 cursor-style = block   
 # отключение мигание курсора 

@@ -1,0 +1,62 @@
+layout {
+    gaps 5
+
+    struts {
+        left 15
+        right 15
+        top 15
+        bottom 15
+    }
+
+    focus-ring {
+        off
+    }
+
+    border {
+        off
+        width 1
+        active-color "#404A64"
+        inactive-color "#2d3547ee"
+    }
+
+    shadow {
+        on
+        softness 4
+        spread 0
+        offset x=0 y=0
+        color "#1a1a1aee"
+    }
+}
+
+blur {
+    passes 2
+    offset 3.5
+    noise 0.02
+    saturation 1.0
+}
+
+window-rule {
+    geometry-corner-radius 10
+    clip-to-geometry true
+    draw-border-with-background false
+
+    opacity 0.98
+
+    background-effect {
+        blur true
+        xray true
+    }
+}
+
+window-rule {
+    match is-active=false
+    opacity 0.95
+}
+
+// Highlight the active window without thickening inactive borders.
+window-rule {
+    match is-active=true
+    border {
+        width 2
+    }
+}

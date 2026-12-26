@@ -65,6 +65,11 @@ vivaldi-stable.conf
 pavucontrol.ini
 mimeapps.list
 gh/
+Codex/
+Ultralystics/
+browser-harness/
+google-chrome-for-testing/
+kicad/
 
 # 5. Скрипты и утилиты (если они не твои)
 wireplumber/ # Конфиги WP обычно лежат в ~/.config/wireplumber, проверь, нужно ли тебе это

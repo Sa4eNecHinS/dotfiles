@@ -1,0 +1,17 @@
+// Night light
+spawn-sh-at-startup "exec wlsunset -T 6500 -t 3500 -S 06:00 -s 21:47 -d 600 >\"$XDG_RUNTIME_DIR/niri-wlsunset.log\" 2>&1"
+
+// Wallpaper
+spawn-at-startup "awww-daemon"
+spawn-sh-at-startup "for i in $(seq 1 50); do awww query >/dev/null 2>&1 && { awww img /home/a_nyone/Pictures/wallpapers/Lady.png; exit; }; sleep 0.1; done"
+spawn-at-startup "/usr/lib/polkit-kde-authentication-agent-1"
+
+// Monitor profiles (Niri-specific scale)
+spawn-at-startup "kanshi" "-c" "/home/a_nyone/.config/niri/kanshi.conf"
+
+// Notifications
+spawn-at-startup "dunst"
+
+// Screen locking at session startup and on idle/sleep events
+spawn-at-startup "gtklock" "-d"
+spawn-at-startup "swayidle" "-w" "-C" "/home/a_nyone/.config/niri/idle.conf"

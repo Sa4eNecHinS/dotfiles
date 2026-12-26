@@ -1,0 +1,13 @@
+prefer-no-csd
+
+screenshot-path "~/Pictures/screenshots/screenshot_%Y%m%d_%H%M%S.png"
+
+hotkey-overlay {
+    skip-at-startup
+}
+
+include "binds.kdl"
+include "input.kdl"
+include "window-rules.kdl"
+include "layout.kdl"
+include "autostart.kdl"
