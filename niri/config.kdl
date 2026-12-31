@@ -1,0 +1,18 @@
+prefer-no-csd
+
+screenshot-path "~/pictures/screenshots/screenshot_%Y%m%d_%H%M%S.png"
+
+hotkey-overlay {
+    skip-at-startup
+}
+
+debug {
+    disable-cursor-plane
+}
+
+include "outputs.kdl"
+include "binds.kdl"
+include "input.kdl"
+include "window-rules.kdl"
+include "layout.kdl"
+include "autostart.kdl"

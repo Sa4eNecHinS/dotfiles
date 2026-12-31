@@ -1,0 +1,16 @@
+// Lock on session startup (not on inactivity).
+spawn-at-startup "gtklock" "-d"
+
+// Night light
+spawn-sh-at-startup "exec wlsunset -T 6500 -t 3800 -S 06:00 -s 21:47 -d 600 >\"$XDG_RUNTIME_DIR/niri-wlsunset.log\" 2>&1"
+
+// Wallpaper
+spawn-at-startup "awww-daemon"
+spawn-sh-at-startup "for i in $(seq 1 50); do awww query >/dev/null 2>&1 && { awww img /home/a_nyone/downloads/wallhaven-e89o9l-wer.jpeg; exit; }; sleep 0.1; done"
+spawn-at-startup "/usr/lib/polkit-kde-authentication-agent-1"
+
+// Notifications
+spawn-at-startup "dunst"
+
+// Lock on suspend or explicit request; no idle actions.
+spawn-at-startup "swayidle" "-w" "-C" "/home/a_nyone/.config/niri/idle.conf"

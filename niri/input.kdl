@@ -1,0 +1,24 @@
+input {
+    keyboard {
+        xkb {
+            layout "us,ru"
+            options "grp:alt_shift_toggle"
+        }
+    }
+
+    mouse {
+        accel-profile "flat"
+        accel-speed 0
+        scroll-method "on-button-down"
+        scroll-button 276
+    }
+
+    warp-mouse-to-focus mode="center-xy-always"
+}
+
+// Use Super+Space to enter the workspace overview.
+gestures {
+    hot-corners {
+        off
+    }
+}

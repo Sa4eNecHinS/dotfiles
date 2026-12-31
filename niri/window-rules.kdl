@@ -1,0 +1,14 @@
+window-rule {
+    match app-id="(?i)^wofi$"
+    match title="(?i)^wofi$"
+    open-floating true
+    // Let Niri center the floating menu on the current output.
+}
+
+// Permit smaller Happ windows if the Wayland client accepts the size.
+window-rule {
+    match app-id=r#"(?i)(^|\.)happ$"#
+    match title="(?i)^happ$"
+    min-width 1
+    min-height 1
+}

@@ -1,69 +1,74 @@
-pulse/
-dconf/
-uv/
-go/
-dotfiles/
-obsidian/
-rncbc.org/
-systemd/
-*.log
-*.tmp
-
-
-# cache
+# Temporary files and cache
 .DS_Store
 Thumbs.db
+*.log
+*.tmp
 *.swp
 *.swo
 *~
 .session
 session/
-*.log
+
+# System and desktop environment
+/pulse/
+/dconf/
+/systemd/
+/wireplumber/
+/xsettingsd/
+/xfce4/
+/kanshi/
+/nwg-displays/
+/nwg-look/
+/qt6ct/
+/wlogout/
+/dolphinrc
+/baloofileinformationrc
+/user-dirs.locale
+/mimeapps.list
 
 # IDE and code editors
 .idea/
 *.project
 *.settings/
-QtProject/
-QtProject.conf
-Code\ -\ OSS/
+/QtProject/
+/QtProject.conf
+/Code\ -\ OSS/
 
-xfce4/
-dolphinrc
-htop/
+# Development tools
+/.wrangler/
+/uv/
+/go/
+/gh/
+/dotfiles/
+/Ultralytics/
 
-# apss and utils
-OpenSCAD/
-fish/
-kanshi/
-nwg-displays/
-nwg-look/
-qt6ct/
-wireplumber/
-wlogout/
-xsettingsd/
-Thunar/
-libreoffice/
-discord/
-BraveSoftware/
-Happ/
-Happ.conf
-photoflare.io/
-qalculate/
-zen/
-pgadmin4/
-kitty/ 
-obsidian/
-pulse/
-dconf/
-uv/
-go/
-htop/
-vivaldi-stable.conf
-pavucontrol.ini
-mimeapps.list
-gh/
+# AI applications
+/Codex/
+/Hermes/
 
-# 5. Скрипты и утилиты (если они не твои)
-wireplumber/ 
-kanshi/ 
+# Browsers and communication
+/BraveSoftware/
+/google-chrome-for-testing/
+/net.imput.helium/
+/vivaldi-stable.conf
+/zen/
+/discord/
+
+# Applications and utilities
+/OpenSCAD/
+/fish/
+/htop/
+/Thunar/
+/libreoffice/
+/Happ/
+/Happ.conf
+/photoflare.io/
+/qalculate/
+/pgadmin4/
+/kitty/
+/obsidian/
+/rncbc.org/
+/pavucontrol.ini
+
+# Configuration backups
+/niri-backup-*/

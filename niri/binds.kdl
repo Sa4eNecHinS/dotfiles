@@ -1,0 +1,56 @@
+binds {
+    Mod+Q { spawn "ghostty"; }
+    Mod+R {
+        spawn "wofi" "--show" "drun" "--normal-window" "--width" "768" "--height" "432";
+    }
+    Mod+B { spawn "helium-browser"; }
+    Mod+E { spawn "thunar"; }
+
+    Mod+C { close-window; }
+    Mod+F { toggle-window-floating; }
+    Mod+M { maximize-column; }
+    Mod+Space { toggle-overview; }
+
+    Mod+Left { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Shift+Up { focus-window-up; }
+    Mod+Shift+Down { focus-window-down; }
+
+    Mod+Shift+Left  { move-column-left; }
+    Mod+Shift+Right { move-column-right; }
+
+    Mod+Up    { focus-workspace-up; }
+    Mod+Down  { focus-workspace-down; }
+
+    // column split
+    Mod+Ctrl+Left  { consume-or-expel-window-left; }
+    Mod+Ctrl+Right { consume-or-expel-window-right; }
+
+    Mod+H { set-window-width "-70"; }
+    Mod+L { set-window-width "+70"; }
+    Mod+K { set-window-height "-70"; }
+    Mod+J { set-window-height "+70"; }
+
+
+    Mod+I { spawn "gtklock" "-d"; }
+    Mod+O { spawn "systemctl" "suspend"; }
+
+    // Screenshots: native Niri selection UI
+    Mod+Shift+S { screenshot show-pointer=false; }
+    Print { screenshot show-pointer=false; }
+
+    // Sound and microphone
+    XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%+" "-l" "1.0"; }
+    XF86AudioLowerVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%-"; }
+    XF86AudioMute allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SINK@" "toggle"; }
+    XF86AudioMicMute allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SOURCE@" "toggle"; }
+
+    // Media
+    XF86AudioNext allow-when-locked=true { spawn "playerctl" "next"; }
+    XF86AudioPrev allow-when-locked=true { spawn "playerctl" "previous"; }
+    XF86AudioPlay allow-when-locked=true { spawn "playerctl" "play-pause"; }
+    XF86AudioPause allow-when-locked=true { spawn "playerctl" "play-pause"; }
+
+    Mod+Shift+Slash { show-hotkey-overlay; }
+    Mod+Shift+E { quit; }
+}
